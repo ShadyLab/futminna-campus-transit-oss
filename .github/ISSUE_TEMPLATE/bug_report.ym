@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a defect or unexpected behavior in the campus transit API, web app, or mobile client
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **futminna-campus-transit-oss**. Please fill out the fields below so maintainers can reproduce the issue.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise summary of the bug.
+      placeholder: e.g., Shuttle ETA stops updating on Route 2 after 18:00 WAT.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps needed to trigger the bug.
+      placeholder: |
+        1. Open the transit map
+        2. Select Main Gate -> Senate Building
+        3. Observe the ETA badge
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual behavior
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / Version
+      description: OS, browser/device, app version, or commit SHA.
+      placeholder: e.g., Android 14, Chrome 131, commit abc1234
+    validations:
+      required: false
