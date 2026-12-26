@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest an improvement, route, or capability for campus transit
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement for **futminna-campus-transit-oss**. Share the problem first so maintainers can evaluate scope and fit.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What limitation or friction affects students, riders, or operators today?
+      placeholder: e.g., Students cannot tell which shuttle has student-fare seats left during peak morning lectures.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature, API change, or UX flow you have in mind.
+      placeholder: e.g., Add an optional occupancy tag (Low / Medium / Full) to stop status updates.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds or simpler options you thought about.
+    validations:
+      required: false
+  - type: checkboxes
+    id: alignment
+    attributes:
+      label: Project alignment
+      options:
+        - label: Fits open-source core transit goals (not locked behind a proprietary paywall)
+          required: false
